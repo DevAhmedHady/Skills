@@ -1,0 +1,42 @@
+{
+  "repo": "DevAhmedHady/Skills",
+  "skills": [],
+  "agents": [
+    {
+      "id": "claude",
+      "name": "Claude Code",
+      "global": "~/.claude/skills",
+      "project": ".claude/skills"
+    },
+    {
+      "id": "copilot",
+      "name": "GitHub Copilot",
+      "global": "~/.copilot/skills",
+      "project": ".github/skills"
+    },
+    {
+      "id": "antigravity",
+      "name": "Antigravity",
+      "global": "~/.gemini/antigravity/skills",
+      "project": ".agent/skills"
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini CLI",
+      "global": "~/.gemini/skills",
+      "project": ".gemini/skills"
+    },
+    {
+      "id": "codex",
+      "name": "Codex",
+      "global": "~/.codex/skills",
+      "project": ".codex/skills"
+    },
+    {
+      "id": "cursor",
+      "name": "Cursor",
+      "global": "~/.cursor/skills",
+      "project": ".cursor/skills"
+    }
+  ]
+}
