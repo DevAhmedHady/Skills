@@ -175,6 +175,7 @@ def main():
     skills = load_skills()
     d = os.path.join(ROOT, "docs")
     os.makedirs(d, exist_ok=True)
+    open(os.path.join(d, ".nojekyll"), "w").close()
     data = {"repo": REPO, "skills": skills,
             "agents": [{"id": a, "name": n, "global": g, "project": p}
                        for a, n, g, p in AGENTS]}
