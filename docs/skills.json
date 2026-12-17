@@ -1,12 +1,6 @@
 {
   "repo": "DevAhmedHady/Skills",
-  "skills": [
-    {
-      "id": "example-skill",
-      "name": "example-skill",
-      "description": "Template skill showing the SKILL.md format. Copy this folder to add a new skill."
-    }
-  ],
+  "skills": [],
   "agents": [
     {
       "id": "claude",

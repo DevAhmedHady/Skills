@@ -3,9 +3,9 @@
 My personal agent skills, installable on Claude Code, GitHub Copilot, Antigravity, Gemini CLI, Codex and Cursor.
 
 ## Add a skill
-Create `skills/<name>/SKILL.md` (with `name` and `description` frontmatter; see `skills/example-skill`) and push to `main`.
-The GitHub Pages site (`https://<user>.github.io/Skills/`) is rebuilt automatically and lists every skill with its install commands.
-Enable it once under **Settings → Pages → Source: GitHub Actions**.
+Add a folder such as `skills/my-skill/` containing a `SKILL.md` file with `name` and `description` frontmatter, then push to `main`. The GitHub Pages site automatically lists every skill it finds and provides copyable install commands for the supported agents.
+
+The site is published at [devahmedhady.github.io/Skills](https://devahmedhady.github.io/Skills/). To enable publishing, open **Settings → Pages** and select **GitHub Actions** as the build and deployment source. The workflow rebuilds and deploys the site on every push to `main`.
 
 ## Install
 ```bash
